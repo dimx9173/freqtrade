@@ -1,22 +1,6 @@
 {
   "strategy_name": "SMAOffsetProtectOptV1",
   "params": {
-    "buy": {
-      "base_nb_candles_buy": 75,
-      "ewo_high": 3.404,
-      "ewo_low": -14.481,
-      "low_offset": 0.976,
-      "rsi_buy": 45
-    },
-    "sell": {
-      "base_nb_candles_sell": 24,
-      "high_offset": 1.074,
-      "pHSL": -0.095,
-      "pPF_1": 0.016,
-      "pPF_2": 0.091,
-      "pSL_1": 0.019,
-      "pSL_2": 0.025
-    },
     "roi": {
       "0": 100.0
     },
@@ -31,8 +15,24 @@
     },
     "max_open_trades": {
       "max_open_trades": 3
+    },
+    "buy": {
+      "base_nb_candles_buy": 34,
+      "ewo_high": 7.906,
+      "ewo_low": -15.309,
+      "low_offset": 0.988,
+      "rsi_buy": 48
+    },
+    "sell": {
+      "base_nb_candles_sell": 64,
+      "high_offset": 1.004,
+      "pHSL": -0.099,
+      "pPF_1": 0.017,
+      "pPF_2": 0.09,
+      "pSL_1": 0.019,
+      "pSL_2": 0.047
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2026-11-29 01:05:01+00:00"
+  "export_time": "2026-11-30 02:09:56.594079+00:00"
 }

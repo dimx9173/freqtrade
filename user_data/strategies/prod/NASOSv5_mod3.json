@@ -2,20 +2,20 @@
   "strategy_name": "NASOSv5_mod3",
   "params": {
     "buy": {
-      "base_nb_candles_buy": 19,
-      "ewo_high": 3.439,
-      "ewo_high_2": 2.859,
-      "ewo_low": -8.142,
-      "lookback_candles": 25,
-      "low_offset": 0.981,
-      "low_offset_2": 0.956,
-      "profit_threshold": 1.02,
-      "rsi_buy": 38,
-      "rsi_fast_buy": 50
+      "base_nb_candles_buy": 50,
+      "ewo_high": 2.241,
+      "ewo_high_2": 4.467,
+      "ewo_low": -8.683,
+      "lookback_candles": 22,
+      "low_offset": 0.963,
+      "low_offset_2": 0.92,
+      "profit_threshold": 1.041,
+      "rsi_buy": 71,
+      "rsi_fast_buy": 49
     },
     "sell": {
-      "base_nb_candles_sell": 12,
-      "high_offset_2": 1.458,
+      "base_nb_candles_sell": 7,
+      "high_offset_2": 1.191,
       "high_offset": 1.01
     },
     "roi": {
@@ -37,5 +37,5 @@
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2026-11-29 01:05:03+00:00"
+  "export_time": "2026-11-30 01:05:04+00:00"
 }
