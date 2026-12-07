@@ -2,15 +2,15 @@
   "strategy_name": "ElliotV5_SMA_ninja",
   "params": {
     "buy": {
-      "base_nb_candles_buy": 48,
-      "ewo_high": 2.247,
-      "ewo_low": -16.203,
-      "low_offset": 0.966,
-      "rsi_buy": 40
+      "base_nb_candles_buy": 69,
+      "ewo_high": 3.944,
+      "ewo_low": -13.138,
+      "low_offset": 0.976,
+      "rsi_buy": 30
     },
     "sell": {
-      "base_nb_candles_sell": 31,
-      "high_offset": 1.088
+      "base_nb_candles_sell": 19,
+      "high_offset": 1.041
     },
     "roi": {
       "0": 0.215,
@@ -32,5 +32,5 @@
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2026-12-06 01:05:03+00:00"
+  "export_time": "2026-12-07 01:05:04+00:00"
 }
